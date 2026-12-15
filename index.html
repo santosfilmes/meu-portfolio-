@@ -684,8 +684,6 @@ document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListen
 
 </script></div><style>
 @font-face{font-family:Geist;src:url(./geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(./normal.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(./italic.woff2) format("woff2");font-style:italic;font-display:swap}
 body{--bg:#101010;--text:#faf9f6;--muted:#b8b7b3;background:var(--bg);font-family:Geist,sans-serif}
 #film{color:#faf9f6}
 #film .piece img{width:100%;display:block}
@@ -704,14 +702,13 @@ body{--bg:#101010;--text:#faf9f6;--muted:#b8b7b3;background:var(--bg);font-famil
 #destaques{--text:#191916;--muted:#585751;color:var(--text);background:#f6f4ef;box-shadow:0 0 0 100vmax #f6f4ef;clip-path:inset(0 -100vmax);padding-block:clamp(48px,6vw,100px);border:0}
 #destaques .glass-action,#destaques .glass-card-panel,#destaques-title,#destaques strong{color:var(--text)}
 #destaques-title{font-size:clamp(44px,6vw,96px);line-height:1.04;letter-spacing:-.055em;font-weight:500}
-#destaques-title em,#contato h2 span{font:italic 1.08em/1 "Instrument Serif",serif;letter-spacing:-.03em}
 #destaques .glass-card img{aspect-ratio:4/5;object-fit:cover}
 #destaques .glass-card:first-child img{object-position:center}
 #destaques .glass-card-panel small{font-size:11px}
 #contato{background:#d6d1c6;color:#111;padding:clamp(36px,6vw,90px) 5%;--text:#111;--muted:#41413f}
 #contato :is(p,h2,span,a:not(.pill)){color:#151513}
 #contato a.pill{color:white;background:#111}
-#contato h2{max-width:none;margin-bottom:34px;font-size:clamp(36px,6.6vw,98px);line-height:1.05;letter-spacing:-.055em}
+#contato h2{font-weight:400;max-width:none;margin-bottom:34px;font-size:clamp(36px,6.6vw,98px);line-height:1.05;letter-spacing:-.055em}
 @media(max-width:740px){
  #showreel h1{font-size:21vw}
  #showreel .cinema-play svg{width:44px;height:44px;padding:12px}
@@ -734,7 +731,7 @@ body{background:var(--ink);color:#f4f1eb;--bg:var(--ink);--accent:var(--hot);--l
 body.cold{--hot:#90c6ef;--tint:#244663}
 main{padding:0 0 var(--deck);overflow:clip}
 main button,#timeline button{background:none;color:inherit;font:inherit;padding:0;border:none;cursor:pointer}
-main h1,main h2,main h3,main p{margin:0}main i{font:italic 1.115em/.89 "Instrument Serif",serif;letter-spacing:-.03em}
+main h1,main h2,main h3,main p{margin:0}main i,#contato h2 span{font:inherit;font-weight:700;letter-spacing:inherit}
 #inicio{height:calc(100svh - var(--deck));min-height:540px;position:relative;isolation:isolate;display:flex;align-items:center;padding:5vh var(--pad) 0;background:radial-gradient(ellipse at 76% 52%,color-mix(in srgb,var(--tint) 32%,transparent),transparent 46%),#080809;overflow:hidden}
 #sculpt{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .mast,.mast nav,.firma,.links,.options,.tag,.browser,.choices,.last,.chapters,.steps,#palette{display:flex;align-items:center}
@@ -745,8 +742,8 @@ main h1,main h2,main h3,main p{margin:0}main i{font:italic 1.115em/.89 "Instrume
 .mast a:hover,.last a:hover,.links button:hover,#palette:hover{color:var(--hot)}
 .tag,.still small,.disciplines small,#sobre .eyebrow{font:500 11px/1.45 Geist;letter-spacing:.155em;text-transform:uppercase;gap:13px;color:#c2bfbd}
 .tag b,#palette b{width:7px;height:7px;display:inline-block;background:var(--hot)}
-#inicio h1{font-size:clamp(52px,6.35vw,138px);font-weight:450;letter-spacing:-.065em;line-height:1.01;margin:clamp(21px,3.5vh,44px) 0 clamp(32px,6vh,72px);color:#f6f3ed}
-#inicio h1 i{font-size:1.13em}.links{gap:32px;font-size:14px;font-weight:500}.links a,.watch{display:inline-flex;align-items:center;gap:24px;border-bottom:1px solid #fff8;min-height:44px}.links span{font-size:21px;color:var(--hot)}.links button{color:#bbb;min-height:44px}
+#inicio h1{font-size:clamp(52px,6.35vw,138px);font-weight:400;letter-spacing:-.065em;line-height:1.01;margin:clamp(21px,3.5vh,44px) 0 clamp(32px,6vh,72px);color:#f6f3ed}
+.links{gap:32px;font-size:14px;font-weight:500}.links a,.watch{display:inline-flex;align-items:center;gap:24px;border-bottom:1px solid #fff8;min-height:44px}.links span{font-size:21px;color:var(--hot)}.links button{color:#bbb;min-height:44px}
 .options{position:absolute;bottom:4%;right:var(--pad);font-size:12px;gap:16px;color:#ccc}.options button{min-height:42px}#palette{gap:10px}#palette b{width:10px;height:10px;border-radius:50%}#freeze{width:40px}
 #timeline{position:fixed;z-index:40;bottom:0;width:100%;height:var(--deck);padding:12px var(--pad) 0;background:#0a0a0bf5;border-top:1px solid #ffffff1f;backdrop-filter:blur(10px)}
 #ruler{position:relative;height:16px;border-bottom:1px solid #ffffff38;background:repeating-linear-gradient(90deg,#ffffff5c 0 1px,transparent 1px 10%) left bottom/20% 6px repeat-x,repeating-linear-gradient(90deg,#bbb 0 1px,transparent 1px 20%)}
@@ -754,7 +751,7 @@ main h1,main h2,main h3,main p{margin:0}main i{font:italic 1.115em/.89 "Instrume
 .chapters a{width:20%;font:500 11px Geist;letter-spacing:.08em;text-transform:uppercase;color:#999;line-height:44px}.chapters a[aria-current],.chapters a:hover{color:var(--hot)}
 #montagem{height:280svh;position:relative}.cutstage{height:calc(100svh - var(--deck));min-height:460px;position:sticky;top:0;display:flex;align-items:flex-end;padding:5vw var(--pad);isolation:isolate;overflow:hidden}
 .cutimg,.cutimg img,.cutimg:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cutimg{z-index:-1;background:#131313}.cutimg img{opacity:0;transition:opacity .5s,scale 1.3s;scale:1.04}.cutimg img.active{opacity:1;scale:1}.cutimg img:last-child{object-position:20% center}.cutimg:after{content:'';background:linear-gradient(90deg,#050507e8,transparent 85%),linear-gradient(0deg,#040405ce,transparent 75%)}
-main h2,#sobre h2{font:450 clamp(46px,6.3vw,120px)/1.02 Geist;letter-spacing:-.06em;margin:24px 0 34px}
+main h2,#sobre h2{font:400 clamp(46px,6.3vw,120px)/1.02 Geist;letter-spacing:-.06em;margin:24px 0 34px}
 .cuttext p{max-width:440px;color:#dedbd5;font-size:clamp(16px,1.3vw,24px)}.steps{gap:8px;margin:28px 0 12px}.steps button{width:63px;text-align:left;line-height:44px;border-top:1px solid #ffffff60;color:#bbb;font-size:13px}.steps .active{border-color:var(--hot);color:var(--hot)}.cuttext .watch{font-size:15px;border-bottom:1px solid white}
 .unit,#sobre{padding:clamp(72px,9vw,180px) var(--pad);width:100%;max-width:none;margin:0;border-top:1px solid var(--line)}
 #projetos{background:#ece9e3;color:#131416}#projetos .tag,#projetos small{color:#545251}.browser{padding:16px 0 20px;gap:16px;font-size:14px}.choices{gap:2vw;flex-wrap:wrap}.choices button,#view{min-height:44px}.choices button{opacity:.65}.choices button[aria-pressed=true],.choices button:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
@@ -908,7 +905,7 @@ main{padding-bottom:calc(var(--deck) + var(--safe))}
 #shelf:not(.list) .still small{display:block;color:#e1effa;letter-spacing:.14em;margin-bottom:.8em;font-size:clamp(9px,.8vw,14px)}
 #shelf:not(.list) .wide span{font-size:10vw;bottom:9%;left:5%;letter-spacing:-.08em}
 #shelf:not(.list) .wide small{font-size:clamp(10px,1vw,17px);margin-bottom:1em}
-#shelf .wide i{font:italic 1.12em/.95 'Instrument Serif';letter-spacing:-.045em}
+#shelf .still.wide span{font-weight:400}
 #shelf:not(.list) [data-project="11"] span{left:64%;font-size:7vw;bottom:38%}
 #shelf:not(.list) [data-project="11"] div:after{background:linear-gradient(90deg,transparent 60%,#00135680)}
 #shelf .still b{position:absolute;right:5%;top:4%;width:clamp(32px,3vw,60px);aspect-ratio:1;display:grid;place-items:center;border:1px solid #fffb;color:white;background:#08121c42;border-radius:50%;font:400 clamp(17px,1.6vw,30px) Geist;transition:background .22s,color .22s}
